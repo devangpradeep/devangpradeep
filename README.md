@@ -8,7 +8,7 @@
 
 <div align="center">
   
-  🔭 I'm currently working on a **Task Management App**
+  🔭 I'm currently working on a **TripSplit**
   
   👯 I'm looking to collaborate on any **Ruby on Rails** project
 </div>
